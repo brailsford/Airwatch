@@ -1,2 +1,0 @@
-# Airwatch
-Airwatch Public Facing
